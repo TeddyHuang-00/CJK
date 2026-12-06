@@ -1,5 +1,5 @@
 #import "@preview/booktabs:0.0.4": *
-#import "@preview/easy-pinyin:0.1.0": pinyin, zhuyin
+#import "@preview/easy-pinyin:0.1.1": pinyin, zhuyin
 #import "@preview/tiaoma:0.4.0": qrcode
 #show: booktabs-default-table-style
 
